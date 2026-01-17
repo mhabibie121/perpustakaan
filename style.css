@@ -68,7 +68,7 @@ header h1 {
   background: linear-gradient(135deg, #3b82f6, #2563eb);
 }
 
-/* Tabel Styling - Kunci agar Kolom Aksi Lurus Sejajar */
+
 .section-title {
   margin-top: 35px;
   font-size: 1.1rem;
@@ -109,7 +109,7 @@ td {
   vertical-align: middle;
 }
 
-/* Pengaturan Lebar Kolom (Penting!) */
+
 .col-main {
   width: 30%;
 }
@@ -128,7 +128,7 @@ td {
   white-space: nowrap;
 }
 
-/* Tombol & Badge */
+
 .btn-mini,
 .btn-mini-link {
   padding: 7px 12px;
@@ -180,7 +180,7 @@ td {
   color: #475569;
 }
 
-/* Modal */
+
 .modal {
   display: none;
   position: fixed;
@@ -255,4 +255,5 @@ select {
     transform: scale(1);
     opacity: 1;
   }
+
 }
