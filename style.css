@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8fafc;
+  margin: 0;
+  padding: 20px;
+  color: #334155;
+}
+
+.dashboard-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  margin: 0;
+  color: #1e293b;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+/* Menu Card */
+.menu-grid {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.card {
+  flex: 1;
+  max-width: 180px;
+  padding: 20px;
+  border-radius: 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  filter: brightness(1.1);
+}
+
+.bg-cyan {
+  background: linear-gradient(135deg, #06b6d4, #0891b2);
+}
+
+.bg-green {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.bg-blue {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+/* Tabel Styling - Kunci agar Kolom Aksi Lurus Sejajar */
+.section-title {
+  margin-top: 35px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-left: 4px solid #3b82f6;
+  padding-left: 12px;
+  color: #1e293b;
+}
+
+.table-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+th {
+  background: #f1f5f9;
+  padding: 14px;
+  text-align: left;
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.85rem;
+  vertical-align: middle;
+}
+
+/* Pengaturan Lebar Kolom (Penting!) */
+.col-main {
+  width: 30%;
+}
+
+.col-date {
+  width: 15%;
+}
+
+.col-status {
+  width: 15%;
+}
+
+.col-action {
+  width: 20%;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Tombol & Badge */
+.btn-mini,
+.btn-mini-link {
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+.bg-orange {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.bg-red {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.bg-blue-btn {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.status-badge.dipinjam {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.status-badge.dikembalikan {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.badge-stok {
+  background: #f1f5f9;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  color: #475569;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+.modal-content-premium {
+  background: white;
+  margin: 5% auto;
+  border-radius: 24px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+}
+
+.close {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #94a3b8;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  font-family: inherit;
+}
+
+.btn-full {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.btn-full:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.animate-pop {
+  animation: pop 0.3s ease-out;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
